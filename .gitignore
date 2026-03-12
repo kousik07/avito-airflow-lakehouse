@@ -21,3 +21,4 @@ silver/
 gold/
 bronze/
 input/
+*.tsv
