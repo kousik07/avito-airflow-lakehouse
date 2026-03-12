@@ -20,3 +20,4 @@ airflow.db
 silver/
 gold/
 bronze/
+input/
